@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#f5a623">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="WinSports">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="India's #1 Cricket Betting Platform - Live Odds, IPL 2026">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>WINSPORTS - Live Cricket Betting</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+</head>
+<body>
+
+<!-- ========== LANDING PAGE ========== -->
+<div id="pg-landing" class="pg">
+  <div class="landing-wrap">
+    <div class="landing-hero">
+      <div class="landing-logo-wrap">
+        <div class="landing-logo-icon">
+          <svg width="50" height="50" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="4" width="6" height="22" rx="3" fill="#f5a623"/>
+            <rect x="21.5" y="24" width="3" height="10" rx="1.5" fill="#e09000"/>
+            <circle cx="10" cy="28" r="7" fill="#e63946"/>
+            <path d="M6 25 Q10 22 14 25" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <path d="M6 31 Q10 34 14 31" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <circle cx="34" cy="10" r="2" fill="#f5a623" opacity="0.9"/>
+            <circle cx="38" cy="18" r="1.5" fill="#f5a623" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="landing-brand">
+          <span class="landing-win">WIN</span><span class="landing-sports">SPORTS</span>
+        </div>
+        <div class="landing-tagline">India's #1 Cricket Betting Platform</div>
+      </div>
+      <div class="landing-features">
+        <div class="lf-item"><i class="fas fa-bolt"></i> Live Odds</div>
+        <div class="lf-item"><i class="fas fa-shield-alt"></i> 100% Secure</div>
+        <div class="lf-item"><i class="fas fa-clock"></i> 24/7 Support</div>
+        <div class="lf-item"><i class="fas fa-rupee-sign"></i> Instant Payout</div>
+      </div>
+    </div>
+    <div class="landing-actions">
+      <button class="landing-login-btn" onclick="showPg('pg-login')">LOGIN</button>
+      <button class="landing-signup-btn" onclick="showPg('pg-register')">CREATE ACCOUNT</button>
+      <button class="landing-wa-btn" onclick="window.open('https://wa.me/916206014774','_blank')">
+        <i class="fab fa-whatsapp" style="font-size:1.2rem"></i> Get Cricket ID on WhatsApp
+      </button>
+    </div>
+    <div class="landing-footer">By continuing you agree to our Terms & Conditions</div>
+  </div>
+</div>
+
+<!-- ========== SPLASH ========== -->
+<div id="splash" class="splash">
+  <div class="splash-logo">
+    <div class="splash-icon"><i class="fas fa-cricket-ball"></i></div>
+    <h1>WIN<span>SPORTS</span></h1>
+    <p>India's #1 Cricket Betting Platform</p>
+  </div>
+  <div class="splash-loader"><div class="loader-bar"></div></div>
+</div>
+
+<!-- ========== LOGIN ========== -->
+<div id="pg-login" class="pg">
+  <div class="auth-wrap">
+    <canvas class="auth-particles" id="login-particles"></canvas>
+    <div class="auth-top">
+      <div class="auth-logo-glow">
+        <div class="auth-logo-icon">
+          <!-- WinSports SVG Logo -->
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Cricket bat -->
+            <rect x="20" y="4" width="6" height="22" rx="3" fill="#f5a623"/>
+            <!-- Bat handle -->
+            <rect x="21.5" y="24" width="3" height="10" rx="1.5" fill="#e09000"/>
+            <!-- Cricket ball -->
+            <circle cx="10" cy="28" r="7" fill="#e63946"/>
+            <path d="M6 25 Q10 22 14 25" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <path d="M6 31 Q10 34 14 31" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <!-- Stars -->
+            <circle cx="34" cy="10" r="2" fill="#f5a623" opacity="0.9"/>
+            <circle cx="38" cy="18" r="1.5" fill="#f5a623" opacity="0.6"/>
+            <circle cx="32" cy="20" r="1" fill="#fff" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="auth-logo-text">
+          <span class="auth-logo-win">WIN</span><span class="auth-logo-sports">SPORTS</span>
+        </div>
+      </div>
+      <p class="auth-tagline"><span class="tagline-text">Bet Smart. Win Big.</span></p>
+    </div>
+    <div class="auth-box">
+      <h2>Welcome Back</h2>
+      <p class="auth-sub">Login to continue</p>
+      <div class="inp-grp">
+        <i class="fas fa-mobile-alt"></i>
+        <input type="tel" id="l-mob" placeholder="Mobile Number" maxlength="10">
+      </div>
+      <div class="inp-grp">
+        <i class="fas fa-lock"></i>
+        <input type="password" id="l-pass" placeholder="Password">
+        <i class="fas fa-eye eye-tog" onclick="toggleEye(this)"></i>
+      </div>
+      <button class="btn-gold btn-shimmer" onclick="doLogin()">LOGIN</button>
+      <div class="auth-links">
+        <span onclick="showPg('pg-register')">New User? <b>Register</b></span>
+        <span onclick="showPg('pg-admin-login')">Admin Login</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== REGISTER ========== -->
+<div id="pg-register" class="pg">
+  <div class="auth-wrap">
+    <canvas class="auth-particles" id="register-particles"></canvas>
+    <div class="auth-top">
+      <div class="auth-logo-glow">
+        <div class="auth-logo-icon">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="4" width="6" height="22" rx="3" fill="#f5a623"/>
+            <rect x="21.5" y="24" width="3" height="10" rx="1.5" fill="#e09000"/>
+            <circle cx="10" cy="28" r="7" fill="#e63946"/>
+            <path d="M6 25 Q10 22 14 25" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <path d="M6 31 Q10 34 14 31" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            <circle cx="34" cy="10" r="2" fill="#f5a623" opacity="0.9"/>
+            <circle cx="38" cy="18" r="1.5" fill="#f5a623" opacity="0.6"/>
+            <circle cx="32" cy="20" r="1" fill="#fff" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="auth-logo-text">
+          <span class="auth-logo-win">WIN</span><span class="auth-logo-sports">SPORTS</span>
+        </div>
+      </div>
+      <p class="auth-tagline"><span class="tagline-text">Join &amp; Start Winning</span></p>
+    </div>
+    <div class="auth-box">
+      <h2>Create Account</h2>
+      <div class="inp-grp"><i class="fas fa-user"></i><input type="text" id="r-name" placeholder="Full Name"></div>
+      <div class="inp-grp">
+        <i class="fas fa-mobile-alt"></i>
+        <input type="tel" id="r-mob" placeholder="Mobile Number" maxlength="10">
+      </div>
+      <div class="inp-grp"><i class="fas fa-lock"></i><input type="password" id="r-pass" placeholder="Password"></div>
+      <div class="inp-grp"><i class="fas fa-lock"></i><input type="password" id="r-cpass" placeholder="Confirm Password"></div>
+      <div class="inp-grp ref-inp-grp"><i class="fas fa-gift"></i><input type="text" id="r-ref" placeholder="Referral Code (Optional)" maxlength="6" style="text-transform:uppercase" oninput="this.value=this.value.toUpperCase()"></div>
+      <button class="btn-gold btn-shimmer" onclick="doRegister()">CREATE ACCOUNT</button>
+      <div class="auth-links"><span onclick="showPg('pg-login')">Already have account? <b>Login</b></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== ADMIN LOGIN ========== -->
+<div id="pg-admin-login" class="pg">
+  <div class="auth-wrap">
+    <div class="auth-top">
+      <div class="auth-logo"><i class="fas fa-shield-alt"></i> ADMIN</div>
+      <p class="auth-tagline">WINSPORTS Control Panel</p>
+    </div>
+    <div class="auth-box">
+      <h2>Admin Login</h2>
+      <div class="inp-grp"><i class="fas fa-user-shield"></i><input type="text" id="a-user" placeholder="Username"></div>
+      <div class="inp-grp"><i class="fas fa-lock"></i><input type="password" id="a-pass" placeholder="Password"></div>
+      <button class="btn-gold" onclick="doAdminLogin()">LOGIN</button>
+      <div class="auth-links"><span onclick="showPg('pg-login')">← Back to User Login</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MAIN APP ========== -->
+<div id="pg-app" class="pg app-layout">
+
+  <!-- REDDYBOOK STYLE TOP HEADER -->
+  <header class="rb-topbar">
+    <div class="rb-logo">
+      <svg width="28" height="28" viewBox="0 0 44 44" fill="none"><rect x="20" y="4" width="6" height="22" rx="3" fill="#f5a623"/><rect x="21.5" y="24" width="3" height="10" rx="1.5" fill="#e09000"/><circle cx="10" cy="28" r="7" fill="#e63946"/><path d="M6 25 Q10 22 14 25" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M6 31 Q10 34 14 31" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg>
+      <span class="rb-logo-text">WIN<span>SPORTS</span></span>
+    </div>
+    <div class="rb-auth-btns" id="rb-auth-area">
+      <button class="rb-signup-btn" onclick="showPg('pg-register')">SIGNUP</button>
+      <button class="rb-login-btn" onclick="showPg('pg-login')">LOGIN</button>
+    </div>
+    <div class="rb-user-area" id="rb-user-area" style="display:none">
+      <div class="rb-bal-pill" onclick="showSec('sec-deposit',null)">
+        <i class="fas fa-wallet"></i> ₹<span id="hdr-bal">0.00</span>
+      </div>
+      <div class="rb-avatar" onclick="showSec('sec-profile',null)"><i class="fas fa-user-circle"></i></div>
+    </div>
+  </header>
+
+  <!-- LIVE TICKER -->
+  <div class="rb-ticker">
+    <div class="rb-ticker-inner" id="rb-ticker-text">
+      🔴 LIVE: KKR vs PBKS &nbsp;|&nbsp; 🔴 LIVE: RCB vs CSK &nbsp;|&nbsp; 🟢 UPCOMING: MI vs RR &nbsp;|&nbsp; 🟢 UPCOMING: GT vs DC &nbsp;|&nbsp;
+    </div>
+  </div>
+
+  <!-- SPORT TABS -->
+  <div class="rb-sport-tabs">
+    <div class="rb-tab active" id="rb-tab-home" onclick="rbTab('home',this)">
+      <i class="fas fa-home"></i><span>HOME</span>
+    </div>
+    <div class="rb-tab" id="rb-tab-inplay" onclick="rbTab('inplay',this)">
+      <i class="fas fa-play-circle"></i><span>IN-PLAY</span>
+    </div>
+    <div class="rb-tab" id="rb-tab-cricket" onclick="rbTab('cricket',this)">
+      <i class="fas fa-cricket-ball"></i><span>CRICKET</span>
+    </div>
+    <div class="rb-tab" id="rb-tab-more" onclick="rbTab('more',this)">
+      <i class="fas fa-bars"></i><span>MORE</span>
+    </div>
+  </div>
+
+  <!-- MAIN SCROLL AREA -->
+  <div class="app-body">
+
+    <!-- HOME -->
+    <section id="sec-home" class="sec active">
+
+      <!-- IPL Banner Strip -->
+      <div class="rb-ipl-strip">
+        <span class="rb-ipl-badge">🏆 IPL 2026</span>
+        <div class="rb-ipl-scroll" id="rb-ipl-scroll">KKR vs PBKS &nbsp;•&nbsp; RCB vs CSK &nbsp;•&nbsp; MI vs RR &nbsp;•&nbsp; GT vs DC &nbsp;•&nbsp;</div>
+      </div>
+
+      <!-- Banner -->
+      <div class="banner-wrap" style="margin:8px 0;border-radius:10px;height:130px">
+        <div class="banner-slider" id="bannerSlider">
+          <div class="b-slide b1"><div class="b-txt"><span class="b-tag">IPL 2026</span><h3>India's Biggest Cricket League</h3><p>Live Odds • Instant Payout</p><button onclick="showSec('sec-matches',null)">BET NOW →</button></div></div>
+          <div class="b-slide b2"><div class="b-txt"><span class="b-tag">WELCOME BONUS</span><h3>10% Bonus on First Deposit</h3><p>Min Deposit ₹500</p><button onclick="showSec('sec-deposit',null)">DEPOSIT →</button></div></div>
+          <div class="b-slide b-wa"><div class="b-txt"><span class="b-tag" style="background:#25D366;color:#fff"><i class="fab fa-whatsapp"></i> WHATSAPP</span><h3>Get Your Cricket ID Now!</h3><p>Instant ID • 24/7 Support</p><button onclick="window.open('https://wa.me/916206014774','_blank')" style="background:#25D366;color:#fff;border-color:#25D366"><i class="fab fa-whatsapp"></i> Chat Now →</button></div></div>
+        </div>
+        <div class="b-dots" id="bDots"></div>
+      </div>
+
+      <!-- CRICKET SECTION -->
+      <div class="rb-section-hdr">
+        <div class="rb-sh-left">
+          <span class="rb-sport-dot cricket"></span>
+          <span class="rb-sh-title">CRICKET</span>
+        </div>
+        <div class="rb-sh-right">
+          <button class="rb-live-btn" onclick="rbTab('inplay',document.getElementById('rb-tab-inplay'))">+ LIVE</button>
+        </div>
+      </div>
+
+      <!-- Match odds header -->
+      <div class="rb-odds-hdr">
+        <span style="flex:1"></span>
+        <span class="rb-oh-back">1</span>
+        <span class="rb-oh-back">X</span>
+        <span class="rb-oh-back">2</span>
+        <span class="rb-oh-lay">1</span>
+        <span class="rb-oh-lay">X</span>
+        <span class="rb-oh-lay">2</span>
+      </div>
+
+      <div id="home-match-list" class="rb-match-list"></div>
+      <div id="home-upcoming-list" class="rb-match-list" style="margin-top:4px"></div>
+
+    </section>
+
+    <!-- MATCHES -->
+    <section id="sec-matches" class="sec">
+      <div class="sec-hdr"><h2>Cricket Matches</h2></div>
+      <div class="tab-row">
+        <button class="tab active" onclick="filterMatch('all',this)">All</button>
+        <button class="tab" onclick="filterMatch('live',this)">🔴 Live</button>
+        <button class="tab" onclick="filterMatch('upcoming',this)">Upcoming</button>
+        <button class="tab" onclick="filterMatch('IPL 2026',this)">IPL 2026</button>
+      </div>
+      <div id="all-match-list" class="match-list"><div class="loading-matches"><i class="fas fa-cricket-ball"></i><p>Loading matches...</p></div></div>
+    </section>
+
+    <!-- MY BETS -->
+    <section id="sec-mybets" class="sec">
+      <div class="sec-hdr"><h2>My Bets</h2></div>
+      <div class="tab-row">
+        <button class="tab" onclick="filterBet('active',this)">Active</button>
+        <button class="tab" onclick="filterBet('won',this)">Won</button>
+        <button class="tab" onclick="filterBet('lost',this)">Lost</button>
+        <button class="tab" onclick="filterBet('refunded',this)">Refunded</button>
+        <button class="tab active" onclick="filterBet('all',this)">All</button>
+      </div>
+      <div id="bet-list"></div>
+    </section>
+
+    <!-- DEPOSIT -->
+    <section id="sec-deposit" class="sec">
+      <!-- STEP 1: Amount Enter -->
+      <div id="dep-step1">
+        <div class="sec-hdr"><h2>💰 Add Funds</h2></div>
+        <div class="dep-step-card">
+          <div class="dep-step-label"><span class="dep-step-num">1</span> Select Amount</div>
+          <div class="dep-chips-grid">
+            <button class="dep-chip-btn" onclick="setDepChip(this,500)">+500</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,1000)">+1000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,5000)">+5000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,10000)">+10000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,25000)">+25000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,50000)">+50000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,100000)">+100000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,500000)">+500000</button>
+            <button class="dep-chip-btn" onclick="setDepChip(this,1000000)">+1000000</button>
+          </div>
+          <div class="dep-note">
+            <i class="fas fa-exclamation-circle"></i>
+            Note : Please allow 30mins for deposit amount to credit, in case of any further delay reach out to customer care.
+          </div>
+          <div class="dep-input-box">
+            <div class="dep-input-label">Enter Amount (INR)</div>
+            <div class="dep-input-row">
+              <input type="number" id="dep-amt" class="dep-amt-field" placeholder="Enter Amount To Be Deposited" oninput="updateDepAmt()">
+              <button class="dep-clear-btn" onclick="clearDepAmt()">Clear</button>
+            </div>
+          </div>
+          <div id="dep-amt-display" style="display:none;text-align:center;margin-top:10px">
+            <div style="font-size:1.8rem;font-weight:900;color:var(--gold)" id="dep-amt-big">₹0</div>
+          </div>
+        </div>
+        <button class="dep-next-btn" onclick="depStep1Confirm()">Next</button>
+      </div>
+
+      <!-- STEP 2: Scanner + UTR -->
+      <div id="dep-step2" style="display:none">
+        <div class="dep-back-row">
+          <button class="dep-back-btn" onclick="depGoBack()"><i class="fas fa-arrow-left"></i> Back</button>
+          <div class="dep-confirmed-amt">₹<span id="dep-confirmed-val">0</span></div>
+        </div>
+
+        <div class="dep-step-card">
+          <div class="dep-step-label"><span class="dep-step-num">2</span> Scan & Pay</div>
+          <div class="dep-scanner-wrap">
+            <div class="dep-qr-box" id="upi-qr-wrap"></div>
+            <div class="dep-upi-info" id="upi-id-show"></div>
+            <div class="dep-copy-row" id="dep-upi-copy-row" style="display:none">
+              <span id="dep-upi-copy-id" style="font-size:.82rem;color:var(--gold);font-weight:700"></span>
+              <button class="dep-copy-btn" onclick="copyUpiId()"><i class="fas fa-copy"></i> Copy</button>
+            </div>
+          </div>
+          <div class="dep-pay-note">
+            <i class="fas fa-info-circle"></i>
+            <span>Scan QR code and pay <strong id="dep-pay-amt">₹0</strong> via UPI app</span>
+          </div>
+        </div>
+
+        <div class="dep-step-card" style="margin-top:12px">
+          <div class="dep-step-label"><span class="dep-step-num">3</span> Enter UTR Number</div>
+          <p style="font-size:.78rem;color:var(--muted);margin-bottom:12px">After payment, find the Transaction ID / UTR number in your UPI app</p>
+          <div class="inp-grp" style="margin-bottom:0">
+            <i class="fas fa-hashtag"></i>
+            <input type="text" id="dep-utr" placeholder="Enter UTR / Transaction ID">
+          </div>
+        </div>
+
+        <button class="btn-gold" style="margin-top:16px" onclick="submitDeposit()">
+          <i class="fas fa-check-circle" style="margin-right:8px"></i> SUBMIT REQUEST
+        </button>
+      </div>
+    </section>
+
+    <!-- WITHDRAW -->
+    <section id="sec-withdraw" class="sec">
+      <div class="sec-hdr"><h2>Withdraw Funds</h2></div>
+      <div class="avail-bal-box">
+        Withdrawable Profit: <strong>₹<span id="wd-avail">0.00</span></strong>
+        <div style="font-size:.72rem;color:var(--muted);margin-top:4px">Only profit amount can be withdrawn (Balance - Deposits)</div>
+      </div>
+      <div id="wd-bank-section">
+        <div id="wd-no-bank" class="info-card"><i class="fas fa-university"></i><p>No bank account linked. Add one below to withdraw.</p></div>
+        <div id="wd-saved-bank" style="display:none" class="saved-bank-card">
+          <i class="fas fa-university"></i>
+          <div><strong id="sb-name"></strong><small id="sb-acc"></small><small id="sb-ifsc"></small></div>
+          <span class="verified-tag"><i class="fas fa-check-circle"></i> Verified</span>
+        </div>
+        <div id="wd-add-bank" class="bank-form-box">
+          <h3>Add Bank Account</h3>
+          <div class="inp-grp"><i class="fas fa-user"></i><input type="text" id="b-holder" placeholder="Account Holder Name"></div>
+          <div class="inp-grp"><i class="fas fa-credit-card"></i><input type="number" id="b-acc" placeholder="Account Number"></div>
+          <div class="inp-grp"><i class="fas fa-credit-card"></i><input type="number" id="b-acc2" placeholder="Confirm Account Number"></div>
+          <div class="inp-grp"><i class="fas fa-building-columns"></i><input type="text" id="b-ifsc" placeholder="IFSC Code" style="text-transform:uppercase" oninput="this.value=this.value.toUpperCase()"></div>
+          <button class="btn-gold" onclick="addBank()">SAVE ACCOUNT</button>
+        </div>
+      </div>
+      <div id="wd-form" style="display:none">
+        <div class="dep-chips-grid" style="margin-bottom:16px">
+          <button class="dep-chip-btn" onclick="setWdChip(this,500)">+500</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,1000)">+1000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,5000)">+5000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,10000)">+10000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,25000)">+25000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,50000)">+50000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,100000)">+100000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,500000)">+500000</button>
+          <button class="dep-chip-btn" onclick="setWdChip(this,1000000)">+1000000</button>
+        </div>
+        <div class="dep-input-box" style="margin-bottom:16px">
+          <div class="dep-input-label">Enter Amount (INR)</div>
+          <div class="dep-input-row">
+            <input type="number" id="wd-amt" class="dep-amt-field" placeholder="Enter Amount To Be Withdrawn">
+            <button class="dep-clear-btn" onclick="clearWdAmt()">Clear</button>
+          </div>
+        </div>
+        <button class="btn-gold" onclick="submitWithdraw()">REQUEST WITHDRAWAL</button>
+      </div>
+    </section>
+
+    <!-- TRANSACTIONS -->
+    <section id="sec-txn" class="sec">
+      <div class="sec-hdr"><h2>Transactions</h2></div>
+      <div class="tab-row">
+        <button class="tab active" onclick="filterTxn('all',this)">All</button>
+        <button class="tab" onclick="filterTxn('deposit',this)">Deposits</button>
+        <button class="tab" onclick="filterTxn('withdraw',this)">Withdrawals</button>
+      </div>
+      <div id="txn-list"></div>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="sec-profile" class="sec">
+      <div class="profile-hero">
+        <div class="ph-avatar"><i class="fas fa-user-circle"></i></div>
+        <h3 id="prof-name">User</h3>
+        <p id="prof-mob">+91 XXXXXXXXXX</p>
+      </div>
+      <div class="prof-stats">
+        <div><span>Balance</span><strong>₹<span id="ps-bal">0</span></strong></div>
+        <div><span>Total Bets</span><strong><span id="ps-bets">0</span></strong></div>
+        <div><span>Won</span><strong>₹<span id="ps-won">0</span></strong></div>
+      </div>
+      <!-- Referral Section -->
+      <div class="referral-card">
+        <div class="ref-header"><i class="fas fa-gift"></i> My Referral</div>
+        <div class="ref-code-wrap">
+          <span class="ref-code-label">Your Code</span>
+          <span class="ref-code-val" id="ref-code-display">WIN---</span>
+        </div>
+        <div class="ref-stats">
+          <div><span>Referred</span><strong><span id="ref-count">0</span> users</strong></div>
+          <div><span>Bonus Earned</span><strong><span id="ref-bonus">₹0.00</span></strong></div>
+        </div>
+        <div class="ref-link-row">
+          <input type="text" id="ref-link-val" class="ref-link-input" readonly placeholder="Your referral link">
+          <button class="ref-copy-btn" onclick="copyReferralLink()"><i class="fas fa-copy"></i></button>
+        </div>
+        <div class="ref-bonus-info"><i class="fas fa-info-circle"></i> Friend gets ₹25 bonus • You get ₹50 bonus per referral</div>
+        <button class="ref-share-btn" onclick="shareReferralLink()"><i class="fas fa-share-alt"></i> Share Referral Link</button>
+      </div>
+
+      <div class="prof-menu">
+        <div onclick="showSec('sec-deposit')"><i class="fas fa-plus-circle"></i> Deposit <i class="fas fa-chevron-right"></i></div>
+        <div onclick="showSec('sec-withdraw')"><i class="fas fa-minus-circle"></i> Withdraw <i class="fas fa-chevron-right"></i></div>
+        <div onclick="showSec('sec-txn')"><i class="fas fa-history"></i> Transactions <i class="fas fa-chevron-right"></i></div>
+        <div onclick="showSec('sec-mybets')"><i class="fas fa-list-check"></i> My Bets <i class="fas fa-chevron-right"></i></div>
+        <div class="logout-row" onclick="doLogout()"><i class="fas fa-sign-out-alt"></i> Logout <i class="fas fa-chevron-right"></i></div>
+      </div>
+    </section>
+
+  </div><!-- end app-body -->
+
+  <!-- BOTTOM NAV - Reddybook Style -->
+  <nav class="rb-bottom-nav">
+    <div class="rb-bn-item active" onclick="showSec('sec-home',this)"><i class="fas fa-home"></i><span>Home</span></div>
+    <div class="rb-bn-item" onclick="showSec('sec-matches',this)"><i class="fas fa-cricket-ball"></i><span>Cricket</span></div>
+    <div class="rb-bn-item" onclick="showSec('sec-deposit',this)"><div class="rb-dep-circle"><i class="fas fa-plus"></i></div><span>Deposit</span></div>
+    <div class="rb-bn-item" onclick="showSec('sec-mybets',this)"><i class="fas fa-list-check"></i><span>My Bets</span></div>
+    <div class="rb-bn-item" onclick="showSec('sec-profile',this)"><i class="fas fa-user"></i><span>Account</span></div>
+  </nav>
+
+</div><!-- end pg-app -->
+
+<!-- ========== ADMIN PANEL ========== -->
+<div id="pg-admin" class="pg admin-pg">
+  <div class="admin-wrap">
+    <aside class="admin-side">
+      <div class="admin-logo"><i class="fas fa-cricket-ball"></i> WIN<span>SPORTS</span><br><small>Admin Panel</small></div>
+      <nav class="admin-nav">
+        <a class="active" onclick="showAdm('adm-dash')"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a onclick="showAdm('adm-matches')"><i class="fas fa-cricket-ball"></i> Matches</a>
+        <a onclick="showAdm('adm-deposits')"><i class="fas fa-arrow-down-to-line"></i> Deposits</a>
+        <a onclick="showAdm('adm-withdrawals')"><i class="fas fa-arrow-up-from-line"></i> Withdrawals</a>
+        <a onclick="showAdm('adm-users')"><i class="fas fa-users"></i> Users</a>
+        <a onclick="showAdm('adm-banners')"><i class="fas fa-image"></i> Banners</a>
+        <a onclick="showAdm('adm-upi')"><i class="fas fa-qrcode"></i> UPI Settings</a>
+        <a onclick="showAdm('adm-sessions')"><i class="fas fa-list-ol"></i> Sessions</a>
+        <a class="adm-logout" onclick="doAdminLogout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        <a onclick="refreshIPL()" style="color:#a78bfa"><i class="fas fa-sync"></i> Refresh IPL</a>
+      </nav>
+    </aside>
+    <main class="admin-body">
+
+      <!-- DASHBOARD -->
+      <div id="adm-dash" class="adm-sec active">
+        <h2 class="adm-title">Dashboard</h2>
+        <div class="adm-stats">
+          <div class="adm-stat-card"><i class="fas fa-users"></i><div><span>Total Users</span><strong id="st-users">0</strong></div></div>
+          <div class="adm-stat-card"><i class="fas fa-arrow-down-to-line"></i><div><span>Total Deposits</span><strong id="st-dep">₹0</strong></div></div>
+          <div class="adm-stat-card"><i class="fas fa-arrow-up-from-line"></i><div><span>Total Withdrawals</span><strong id="st-wd">₹0</strong></div></div>
+          <div class="adm-stat-card"><i class="fas fa-cricket-ball"></i><div><span>Active Matches</span><strong id="st-matches">0</strong></div></div>
+        </div>
+        <h3 class="adm-sub">Pending Requests</h3>
+        <div id="adm-pending"></div>
+      </div>
+
+      <!-- MATCHES -->
+      <div id="adm-matches" class="adm-sec">
+        <div class="adm-hdr"><h2 class="adm-title">Manage Matches</h2><button class="btn-gold sm" onclick="toggleAddMatch()">+ Add Match</button></div>
+        <div id="adm-add-match-form" style="display:none" class="adm-form">
+          <div class="form-row">
+            <div class="inp-grp"><label>Team 1</label><input type="text" id="m-t1" placeholder="e.g. Mumbai Indians"></div>
+            <div class="inp-grp"><label>Team 2</label><input type="text" id="m-t2" placeholder="e.g. Chennai Super Kings"></div>
+          </div>
+          <div class="form-row">
+            <div class="inp-grp"><label>Date & Time</label><input type="datetime-local" id="m-dt"></div>
+            <div class="inp-grp"><label>Tournament</label>
+              <select id="m-tour"><option>IPL 2026</option><option>T20 World Cup</option><option>India vs Pakistan</option><option>ODI Series</option><option>Test Series</option></select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="inp-grp"><label>Match Type</label><select id="m-type"><option>T20</option><option>ODI</option><option>Test</option></select></div>
+            <div class="inp-grp"><label>Status</label><select id="m-status"><option value="upcoming">Upcoming</option><option value="live">Live</option></select></div>
+          </div>
+          <div class="form-row">
+            <div class="inp-grp"><label>Team 1 Win Odds</label><input type="number" id="m-o1" placeholder="1.85" step="0.01"></div>
+            <div class="inp-grp"><label>Team 2 Win Odds</label><input type="number" id="m-o2" placeholder="2.10" step="0.01"></div>
+          </div>
+          <div class="form-row">
+            <div class="inp-grp"><label>Toss T1 Odds</label><input type="number" id="m-to1" placeholder="1.90" step="0.01"></div>
+            <div class="inp-grp"><label>Toss T2 Odds</label><input type="number" id="m-to2" placeholder="1.90" step="0.01"></div>
+          </div>
+          <button class="btn-gold" onclick="addMatch()">ADD MATCH</button>
+          <button class="btn-sec" onclick="toggleAddMatch()">Cancel</button>
+        </div>
+        <div id="adm-match-list"></div>
+      </div>
+
+      <!-- DEPOSITS -->
+      <div id="adm-deposits" class="adm-sec">
+        <h2 class="adm-title">Deposit Requests</h2>
+        <div class="tab-row"><button class="tab active" onclick="admDepFilter('pending',this)">Pending</button><button class="tab" onclick="admDepFilter('approved',this)">Approved</button><button class="tab" onclick="admDepFilter('rejected',this)">Rejected</button></div>
+        <div id="adm-dep-list"></div>
+      </div>
+
+      <!-- WITHDRAWALS -->
+      <div id="adm-withdrawals" class="adm-sec">
+        <h2 class="adm-title">Withdrawal Requests</h2>
+        <div class="tab-row"><button class="tab active" onclick="admWdFilter('pending',this)">Pending</button><button class="tab" onclick="admWdFilter('approved',this)">Approved</button><button class="tab" onclick="admWdFilter('rejected',this)">Rejected</button></div>
+        <div id="adm-wd-list"></div>
+      </div>
+
+      <!-- USERS -->
+      <div id="adm-users" class="adm-sec">
+        <h2 class="adm-title">All Users</h2>
+        <div id="adm-user-list"></div>
+      </div>
+
+      <!-- BANNERS -->
+      <div id="adm-banners" class="adm-sec">
+        <h2 class="adm-title">Manage Banners</h2>
+        <div class="adm-form">
+          <div class="inp-grp"><label>Banner Title</label><input type="text" id="bn-title" placeholder="e.g. IPL 2026 - Bet Now"></div>
+          <div class="inp-grp"><label>Subtitle</label><input type="text" id="bn-sub" placeholder="Subtitle text"></div>
+          <div class="inp-grp"><label>Button Text</label><input type="text" id="bn-btn" placeholder="BET NOW"></div>
+          <div class="inp-grp" style="flex-direction:column;align-items:flex-start">
+            <label>Banner Image (Select from gallery - optional)</label>
+            <div class="upload-box" onclick="document.getElementById('bn-img-input').click()">
+              <i class="fas fa-image"></i>
+              <span id="bn-img-label">Click to select banner image</span>
+              <input type="file" id="bn-img-input" accept="image/*" style="display:none" onchange="previewBannerImg(this)">
+            </div>
+            <img id="bn-img-preview" style="display:none;width:100%;max-height:100px;object-fit:cover;border-radius:10px;margin-top:8px;border:2px solid var(--gold)">
+          </div>
+          <div class="inp-grp" id="bn-color-row" style="flex-direction:column;align-items:flex-start">
+            <label>Or choose gradient colors</label>
+            <div style="display:flex;gap:12px;margin-top:6px">
+              <div><label style="font-size:.7rem;color:var(--muted)">Color 1</label><input type="color" id="bn-c1" value="#1a1a2e" style="width:60px;height:36px;border-radius:8px;border:none;cursor:pointer"></div>
+              <div><label style="font-size:.7rem;color:var(--muted)">Color 2</label><input type="color" id="bn-c2" value="#0f3460" style="width:60px;height:36px;border-radius:8px;border:none;cursor:pointer"></div>
+            </div>
+          </div>
+          <button class="btn-gold" onclick="addBanner()">ADD BANNER</button>
+        </div>
+        <div id="adm-banner-list"></div>
+      </div>
+
+      <!-- UPI SETTINGS -->
+      <div id="adm-upi" class="adm-sec">
+        <h2 class="adm-title">UPI / Scanner Settings</h2>
+        <p class="adm-note">Add up to 6 UPI scanners. One will be shown randomly to users during deposit.</p>
+        <div id="upi-slots"></div>
+        <div class="adm-form">
+          <div class="inp-grp"><label>UPI ID</label><input type="text" id="new-upi-id" placeholder="yourname@upi"></div>
+          <div class="inp-grp"><label>Account Name</label><input type="text" id="new-upi-name" placeholder="Account holder name"></div>
+          <div class="inp-grp" style="flex-direction:column;align-items:flex-start">
+            <label>QR Scanner Image (Select from gallery)</label>
+            <div class="upload-box" onclick="document.getElementById('upi-img-input').click()">
+              <i class="fas fa-qrcode"></i>
+              <span id="upi-img-label">Click to select QR image</span>
+              <input type="file" id="upi-img-input" accept="image/*" style="display:none" onchange="previewUPIImg(this)">
+            </div>
+            <img id="upi-img-preview" style="display:none;width:130px;height:130px;object-fit:cover;border-radius:10px;margin-top:8px;border:2px solid var(--gold)">
+          </div>
+          <button class="btn-gold" onclick="addUPI()">ADD UPI SCANNER</button>
+        </div>
+      </div>
+
+      <!-- SESSIONS CONTROL -->
+      <div id="adm-sessions" class="adm-sec">
+        <h2 class="adm-title">Sessions Control</h2>
+        <p class="adm-note">Match select karo aur sessions/fancy bets set karo. Yeh users ko match detail page mein dikhega.</p>
+
+        <!-- Match Select -->
+        <div class="adm-form">
+          <div class="inp-grp">
+            <label>Match Select Karo</label>
+            <select id="sess-match-sel" onchange="loadSessionsForMatch(this.value)">
+              <option value="">-- Match Select Karo --</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Sessions Editor -->
+        <div id="sess-editor" style="display:none">
+          <div class="adm-hdr">
+            <h3 class="adm-sub" id="sess-match-title">Sessions</h3>
+            <button class="btn-gold sm" onclick="addSessionRow()">+ Add Session</button>
+          </div>
+
+          <div class="adm-form">
+            <h4 style="margin-bottom:12px;color:var(--gold)">📋 Session Bets (Over Runs)</h4>
+            <div id="sess-rows"></div>
+            <button class="btn-gold" style="margin-top:12px" onclick="saveSessions()">SAVE SESSIONS</button>
+          </div>
+
+          <div class="adm-form" style="margin-top:16px">
+            <h4 style="margin-bottom:12px;color:var(--gold)">⭐ Fancy Bets</h4>
+            <div id="fancy-rows"></div>
+            <button class="btn-gold sm" onclick="addFancyRow()" style="margin-bottom:12px">+ Add Fancy</button>
+            <button class="btn-gold" onclick="saveFancy()">SAVE FANCY BETS</button>
+          </div>
+
+          <!-- Match Status Control -->
+          <div class="adm-form" style="margin-top:16px">
+            <h4 style="margin-bottom:12px;color:var(--gold)">🔴 Match Status</h4>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <button class="btn-approve" onclick="setMatchStatus('live')">Set LIVE</button>
+              <button class="btn-edit" onclick="setMatchStatus('upcoming')">Set Upcoming</button>
+              <button class="btn-reject" onclick="setMatchStatus('completed')">Set Completed</button>
+            </div>
+          </div>
+
+          <!-- Toss Control -->
+          <div class="adm-form" style="margin-top:16px">
+            <h4 style="margin-bottom:12px;color:var(--gold)">🪙 Toss Odds Control</h4>
+            <div class="form-row">
+              <div class="inp-grp">
+                <label id="toss-t1-label">Team 1 Toss Back</label>
+                <input type="number" id="toss-back1" placeholder="1.90" step="0.01" value="1.90">
+              </div>
+              <div class="inp-grp">
+                <label id="toss-t2-label">Team 2 Toss Back</label>
+                <input type="number" id="toss-back2" placeholder="1.90" step="0.01" value="1.90">
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+              <button class="btn-approve" onclick="saveTossOdds()">💾 Save Toss Odds</button>
+              <button class="btn-reject" onclick="suspendToss()">🔒 Suspend Toss</button>
+              <button class="btn-edit" onclick="resumeToss()">🔓 Resume Toss</button>
+            </div>
+            <div id="toss-status" style="margin-top:8px;font-size:.78rem;color:var(--muted)"></div>
+          </div>
+
+          <!-- Bookmaker Odds Control -->
+          <div class="adm-form" style="margin-top:16px">
+            <h4 style="margin-bottom:12px;color:var(--gold)">📖 Bookmaker Odds Control</h4>
+            <div class="form-row">
+              <div class="inp-grp">
+                <label id="bm-t1-label">Team 1 BM Back</label>
+                <input type="number" id="bm-back1" placeholder="95" step="1" value="95">
+              </div>
+              <div class="inp-grp">
+                <label id="bm-t2-label">Team 2 BM Back</label>
+                <input type="number" id="bm-back2" placeholder="105" step="1" value="105">
+              </div>
+            </div>
+            <div class="form-row" style="margin-top:8px">
+              <div class="inp-grp">
+                <label>Team 1 BM Lay</label>
+                <input type="number" id="bm-lay1" placeholder="97" step="1" value="97">
+              </div>
+              <div class="inp-grp">
+                <label>Team 2 BM Lay</label>
+                <input type="number" id="bm-lay2" placeholder="107" step="1" value="107">
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+              <button class="btn-approve" onclick="saveBookmakerOdds()">💾 Save BM Odds</button>
+              <button class="btn-reject" onclick="suspendBookmaker()">🔒 Suspend BM</button>
+              <button class="btn-edit" onclick="resumeBookmaker()">🔓 Resume BM</button>
+            </div>
+            <div id="bm-status" style="margin-top:8px;font-size:.78rem;color:var(--muted)"></div>
+          </div>
+
+          <!-- Match Odds Control -->
+          <div class="adm-form" style="margin-top:16px">
+            <h4 style="margin-bottom:12px;color:var(--gold)">📊 Match Odds Control</h4>
+            <div class="form-row">
+              <div class="inp-grp">
+                <label id="mo-t1-label">Team 1 Back</label>
+                <input type="number" id="mo-back1" placeholder="1.85" step="0.01" value="1.85">
+              </div>
+              <div class="inp-grp">
+                <label id="mo-t2-label">Team 2 Back</label>
+                <input type="number" id="mo-back2" placeholder="2.10" step="0.01" value="2.10">
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+              <button class="btn-approve" onclick="saveMatchOdds()">💾 Save Match Odds</button>
+              <button class="btn-reject" onclick="suspendMatchOdds()">🔒 Suspend Match</button>
+              <button class="btn-edit" onclick="resumeMatchOdds()">🔓 Resume Match</button>
+            </div>
+            <div id="mo-status" style="margin-top:8px;font-size:.78rem;color:var(--muted)"></div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<!-- ========== BET MODAL ========== -->
+<div id="bet-modal" class="modal-bg" style="display:none">
+  <div class="bet-modal-new">
+    <!-- Header: Team name + Odds -->
+    <div class="bm-header">
+      <div class="bm-team-row">
+        <span class="bm-team-name" id="bm-team-name">Team</span>
+        <div style="display:flex;align-items:center;gap:10px">
+          <span class="bm-odds-val" id="bm-odds-val">0.00</span>
+          <button class="bm-close-btn" onclick="closeBetModal()">✕</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Odd Value + Amount row -->
+    <div class="bm-top-row">
+      <div class="bm-odd-section">
+        <div class="bm-label">Odd Value</div>
+        <div class="bm-odd-ctrl">
+          <button class="bm-minus" onclick="adjustOdds(-0.01)">−</button>
+          <span class="bm-odd-num" id="bm-odd-display">0.00</span>
+          <button class="bm-plus" onclick="adjustOdds(0.01)">+</button>
+        </div>
+      </div>
+      <div class="bm-amt-section">
+        <div class="bm-label" style="text-align:right">Amount</div>
+        <input type="number" id="bet-amt" class="bm-amt-input" placeholder="0" oninput="calcWin()">
+      </div>
+    </div>
+
+    <!-- Stake chips row 1 -->
+    <div class="bm-chips">
+      <button class="bm-chip" onclick="addBetAmt(100)">+100</button>
+      <button class="bm-chip" onclick="addBetAmt(200)">+200</button>
+      <button class="bm-chip" onclick="addBetAmt(500)">+500</button>
+      <button class="bm-chip" onclick="addBetAmt(1000)">+1,000</button>
+    </div>
+    <!-- Stake chips row 2 -->
+    <div class="bm-chips">
+      <button class="bm-chip" onclick="addBetAmt(2000)">+2,000</button>
+      <button class="bm-chip" onclick="addBetAmt(5000)">+5,000</button>
+      <button class="bm-chip" onclick="addBetAmt(10000)">+10,000</button>
+      <button class="bm-chip" onclick="addBetAmt(25000)">+25,000</button>
+    </div>
+
+    <!-- Action buttons -->
+    <div class="bm-actions">
+      <button class="bm-min" onclick="setMinStake()">MIN STAKE</button>
+      <button class="bm-max" onclick="setMaxStake()">MAX STAKE</button>
+      <button class="bm-edit" onclick="editStake()">EDIT STAKE</button>
+      <button class="bm-clear" onclick="clearStake()">CLEAR</button>
+    </div>
+
+    <!-- P&L + Place Bet -->
+    <div class="bm-footer">
+      <div class="bm-pnl">
+        <div class="bm-pnl-row">
+          <span>Your profit/loss as per placed bet</span>
+          <span class="bm-profit" id="bm-profit">0.00</span>
+        </div>
+        <div class="bm-pnl-row">
+          <span>Total Amount (in PTS)</span>
+          <strong id="bm-total">0.00</strong>
+        </div>
+      </div>
+      <button class="bm-place-btn" onclick="placeBet()">Place Bet</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast"></div>
+
+<!-- PWA Install Banner -->
+<div id="install-banner" class="install-banner" style="display:none">
+        <span>📱 Install WinSports App</span>
+  <button onclick="installPWA()">Install</button>
+  <button class="ib-close" onclick="document.getElementById('install-banner').style.display='none'">✕</button>
+</div>
+
+<!-- MATCH DETAIL PAGE -->
+<div id="match-detail-page" style="display:none;position:fixed;inset:0;z-index:150;background:var(--bg);flex-direction:column">
+  <div class="md-topbar">
+    <button onclick="closeMatchDetail()"><i class="fas fa-arrow-left"></i></button>
+    <span>Match Betting</span>
+    <span></span>
+  </div>
+  <div style="flex:1;overflow-y:auto;padding:12px 14px 80px" id="match-detail-content"></div>
+</div>
+
+<script src="js/db.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+<script>
+// Clear ALL service workers and caches on load
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.getRegistrations().then(regs=>{
+    regs.forEach(r=>r.unregister());
+    console.log('SW cleared');
+  });
+}
+if('caches' in window){
+  caches.keys().then(keys=>{
+    keys.forEach(k=>caches.delete(k));
+    console.log('Cache cleared');
+  });
+}
+
+// Register PWA Service Worker
+if('serviceWorker' in navigator){
+  window.addEventListener('load', ()=>{
+    navigator.serviceWorker.register('/sw.js').then(()=>{
+      console.log('✅ PWA Ready');
+    }).catch(()=>{});
+  });
+}
+
+// PWA Install prompt
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt', e=>{
+  e.preventDefault();
+  deferredPrompt = e;
+  document.getElementById('install-banner').style.display='flex';
+});
+
+function installPWA(){
+  if(deferredPrompt){
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(()=>{
+      deferredPrompt=null;
+      document.getElementById('install-banner').style.display='none';
+    });
+  }
+}
+
+window.addEventListener('appinstalled', ()=>{
+  document.getElementById('install-banner').style.display='none';
+});
+
+// ===== AUTH PARTICLES ANIMATION =====
+function initParticles(canvasId){
+  const canvas=document.getElementById(canvasId);
+  if(!canvas)return;
+  const ctx=canvas.getContext('2d');
+  canvas.width=canvas.offsetWidth||window.innerWidth;
+  canvas.height=canvas.offsetHeight||window.innerHeight;
+  const particles=[];
+  const count=28;
+  for(let i=0;i<count;i++){
+    particles.push({
+      x:Math.random()*canvas.width,
+      y:Math.random()*canvas.height,
+      r:Math.random()*3+1.5,
+      dx:(Math.random()-.5)*.6,
+      dy:(Math.random()-.5)*.6,
+      alpha:Math.random()*.5+.15,
+      color:Math.random()>.5?'245,166,35':'255,255,255'
+    });
+  }
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    particles.forEach(p=>{
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=`rgba(${p.color},${p.alpha})`;
+      ctx.fill();
+      p.x+=p.dx; p.y+=p.dy;
+      if(p.x<0||p.x>canvas.width)p.dx*=-1;
+      if(p.y<0||p.y>canvas.height)p.dy*=-1;
+    });
+    // Draw connecting lines
+    for(let i=0;i<particles.length;i++){
+      for(let j=i+1;j<particles.length;j++){
+        const dist=Math.hypot(particles[i].x-particles[j].x,particles[i].y-particles[j].y);
+        if(dist<100){
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x,particles[i].y);
+          ctx.lineTo(particles[j].x,particles[j].y);
+          ctx.strokeStyle=`rgba(245,166,35,${.12*(1-dist/100)})`;
+          ctx.lineWidth=.5;
+          ctx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+}
+// Init particles when login/register pages are shown
+const _origShowPg=window.showPg;
+window.showPg=function(id){
+  _origShowPg(id);
+  if(id==='pg-login')setTimeout(()=>initParticles('login-particles'),50);
+  if(id==='pg-register')setTimeout(()=>initParticles('register-particles'),50);
+};
+// Init on first load if login page is shown
+setTimeout(()=>{
+  if(document.getElementById('pg-login')?.classList.contains('active'))initParticles('login-particles');
+},2000);
+</script>
+</body>
+</html>

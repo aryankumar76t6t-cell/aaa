@@ -1,0 +1,49 @@
+====================================
+WINSPORTS - Online Deploy Guide
+====================================
+
+FREE DEPLOY - Railway.app
+====================================
+
+STEP 1: GitHub pe upload karo
+------------------------------
+1. github.com pe account banao (free)
+2. New Repository banao - naam: "winsports"
+3. "win-sports" folder ki saari files upload karo
+
+STEP 2: Railway pe deploy karo
+--------------------------------
+1. railway.app kholo
+2. "Start a New Project" click karo
+3. "Deploy from GitHub repo" select karo
+4. GitHub se login karo
+5. "winsports" repository select karo
+6. Deploy hoga automatically
+
+STEP 3: Environment Variable add karo
+---------------------------------------
+Railway Dashboard mein:
+- Variables tab mein jao
+- Add karo: ODDS_API_KEY = 4660a94640e06935a689194801663bcd
+
+STEP 4: Live link milega
+--------------------------
+Format: https://winsports-xxxx.up.railway.app
+
+====================================
+CUSTOM DOMAIN - www.winsports.in
+====================================
+
+1. Domain kharido: namecheap.com ya godaddy.com
+   - .in domain = ~Rs 800/year
+   - .com domain = ~Rs 1200/year
+
+2. Railway Dashboard mein:
+   - Settings > Domains > Add Custom Domain
+   - "winsports.in" type karo
+
+3. Namecheap/GoDaddy mein DNS settings:
+   - CNAME record add karo
+   - Railway ka domain point karo
+
+====================================
